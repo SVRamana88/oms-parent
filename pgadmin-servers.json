@@ -1,0 +1,9 @@
+{
+  "Servers": {
+    "1": { "Name": "OMS — Users",        "Group": "OMS", "Host": "postgres-users",        "Port": 5432, "MaintenanceDB": "users_db",        "Username": "postgres", "SSLMode": "prefer" },
+    "2": { "Name": "OMS — Inventory",    "Group": "OMS", "Host": "postgres-inventory",    "Port": 5432, "MaintenanceDB": "inventory_db",    "Username": "postgres", "SSLMode": "prefer" },
+    "3": { "Name": "OMS — Payment",      "Group": "OMS", "Host": "postgres-payment",      "Port": 5432, "MaintenanceDB": "payment_db",      "Username": "postgres", "SSLMode": "prefer" },
+    "4": { "Name": "OMS — Orders",       "Group": "OMS", "Host": "postgres-orders",       "Port": 5432, "MaintenanceDB": "orders_db",       "Username": "postgres", "SSLMode": "prefer" },
+    "5": { "Name": "OMS — Notification", "Group": "OMS", "Host": "postgres-notification", "Port": 5432, "MaintenanceDB": "notification_db", "Username": "postgres", "SSLMode": "prefer" }
+  }
+}
